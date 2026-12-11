@@ -17,7 +17,7 @@ window.SITE_DATA = {
     hero: {
       badge: "PhD Student · Political Science & Public Policy",
       name: "Yu-Hung Johnson Sun",
-      affiliation: "National Taiwan University",
+      affiliation: "University of Toronto",
       bio: "Hi there! I am a PhD student specializing in political science and public policy. My research areas include parliamentary studies, data governance, and human resource management in government sectors. I am proficient in statistical software and programming languages such as Stata, R, and Python. I also have experience utilizing machine learning and natural language processing techniques for various research projects.",
       interests: [
         "Parliamentary Studies",
@@ -36,7 +36,7 @@ window.SITE_DATA = {
       },
       {
         title: "Programming & NLP / ML",
-        items: ["Python", "PyTorch", "Hugging Face", "LLMs / Zero-shot", "BERTopic", "RAG"]
+        items: ["Python", "PyTorch", "Hugging Face", "LLMs", "BERTopic", "RAG"]
       },
       {
         title: "Spatial & Data Processing",
@@ -196,8 +196,8 @@ window.SITE_DATA = {
     contact: {
       emailTitle: "Email",
       addressTitle: "Mailing Address",
-      addressValue: "Room 322, College of Social Sciences, No. 1, Sec. 4, Roosevelt Road, Taipei 10617, Taiwan (R.O.C.)",
-      emails: ["f10343017@ntu.edu.tw", "yuhungsun11@gmail.com"],
+      addressValue: "Department of Political Science, Sidney Smith Hall, Room 3018, 100 St. George Street, Toronto, ON M5S 3G3",
+      emails: ["yuhung.sun@mail.utoronto.ca", "yuhungsun11@gmail.com"],
       copy: "Copy",
       copied: "Copied!"
     },
@@ -220,8 +220,8 @@ window.SITE_DATA = {
     },
     hero: {
       badge: "政治學與公共行政博士研究生",
-      name: "孫育弘 (Yu-Hung Johnson Sun)",
-      affiliation: "國立臺灣大學",
+      name: "孫育弘",
+      affiliation: "多倫多大學",
       bio: "你好！我是一名專攻政治學與公共行政的博士研究生，我的研究領域包括國會研究、資料治理、以及公部門人力資源管理。在研究方法上我主要是以量化研究為主。我擅長使用 Stata 和 R 等統計軟體，同時也精通 Python。此外，我也在多個研究中積累了使用機器學習和自然語言處理等技術的經驗。",
       interests: [
         "國會研究",
@@ -240,7 +240,7 @@ window.SITE_DATA = {
       },
       {
         title: "程式設計與 NLP / ML",
-        items: ["Python", "PyTorch", "Hugging Face", "LLM 零樣本分類", "BERTopic", "RAG"]
+        items: ["Python", "PyTorch", "Hugging Face", "LLMs", "BERTopic", "RAG"]
       },
       {
         title: "空間分析與文本處理",
@@ -400,8 +400,8 @@ window.SITE_DATA = {
     contact: {
       emailTitle: "電子信箱",
       addressTitle: "郵寄地址",
-      addressValue: "10617 臺北市大安區羅斯福路四段 1 號 國立臺灣大學社會科學院頤賢館 322 室",
-      emails: ["f10343017@ntu.edu.tw", "yuhungsun11@gmail.com"],
+      addressValue: "Department of Political Science, Sidney Smith Hall, Room 3018, 100 St. George Street, Toronto, ON M5S 3G3",
+      emails: ["yuhung.sun@mail.utoronto.ca", "yuhungsun11@gmail.com"],
       copy: "複製",
       copied: "已複製！"
     },
